@@ -1,0 +1,121 @@
+/* Typography riêng cho bài viết SEO – ghi đè style h1/h2/p/ul toàn cục */
+.article {
+  color: #2b2b2b;
+  font-size: 17px;
+  line-height: 1.8;
+}
+@media (min-width: 768px) {
+  .article { font-size: 18px; }
+}
+.article h2 {
+  color: #111827;
+  font-size: 1.55rem;
+  line-height: 1.3;
+  font-weight: 700;
+  padding: 0 0 0 14px;
+  margin: 2.4rem 0 1rem;
+  border-left: 5px solid #e08a0d;
+  scroll-margin-top: 150px;
+}
+@media (min-width: 768px) {
+  .article h2 { font-size: 1.85rem; line-height: 1.3; padding: 0 0 0 16px; }
+}
+.article h3 {
+  color: #bc700a;
+  font-size: 1.2rem;
+  line-height: 1.4;
+  font-weight: 700;
+  margin: 1.6rem 0 0.6rem;
+}
+@media (min-width: 768px) {
+  .article h3 { font-size: 1.3rem; }
+}
+.article p { margin: 0 0 1rem; text-align: justify; }
+.article ul { margin: 0 0 1.2rem; padding-left: 0; list-style: none; }
+.article ul li {
+  position: relative;
+  padding-left: 1.6rem;
+  margin-bottom: 0.45rem;
+}
+.article ul li::before {
+  content: '';
+  position: absolute;
+  left: 0.3rem;
+  top: 0.72em;
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background: #e08a0d;
+}
+.article a { color: #bc700a; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.article a:hover { color: #111827; }
+.article strong { color: #374151; font-weight: 600; }
+.article figure { margin: 1.6rem 0; }
+.article figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 6px 24px rgba(17, 24, 39, 0.12);
+}
+.article figcaption {
+  text-align: center;
+  font-size: 15px;
+  color: #6b7280;
+  font-style: italic;
+  margin-top: 0.6rem;
+}
+.figRow { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+@media (min-width: 640px) {
+  .figRow { grid-template-columns: 1fr 1fr; }
+  .figRow img { aspect-ratio: 3 / 4; object-fit: cover; }
+}
+.note {
+  background: #fdf7ef;
+  border: 1px solid #f5d6af;
+  border-left: 5px solid #e08a0d;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  margin: 1.4rem 0;
+}
+.note p:last-child { margin-bottom: 0; }
+.step {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.1rem;
+}
+.stepNum {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #bc700a, #e08a0d);
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+.step h3 { margin-top: 0.3rem; }
+.faq details {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  margin-bottom: 0.8rem;
+  background: #fff;
+  overflow: hidden;
+}
+.faq summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 1rem 1.2rem;
+  font-weight: 700;
+  color: #111827;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; color: #e08a0d; font-size: 1.4rem; line-height: 1; }
+.faq details[open] summary::after { content: '–'; }
+.faq details[open] summary { background: #fdf7ef; }
+.faq .answer { padding: 0.9rem 1.2rem 0.2rem; }

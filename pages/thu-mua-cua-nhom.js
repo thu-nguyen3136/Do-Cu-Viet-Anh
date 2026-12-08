@@ -93,6 +93,29 @@ export default function ThuMuaCuaNhomPage() {
                 Hãy liên hệ ngay cho Việt Anh khi bạn có nhu cầu muốn thanh lý cửa nhôm cũ nhé, để chúng tôi giúp ngôi nhà, nhà xưởng, công ty của bạn thêm sạch sẽ và tiết kiệm được một phần kinh tế.
               </p>
 
+              {/* Bài viết khu vực */}
+              <div className="mt-10 p-5 rounded-lg border border-[#f5d6af] bg-[#fdf7ef]">
+                <p className="!mb-2 font-bold text-[#111111]">Bài viết liên quan:</p>
+                <p className="!mb-0">
+                  👉 <Link href="/thu-mua-cua-nhom-xingfa-quan-1" className="text-[#bc700a] font-bold underline">Thu mua cửa nhôm Xingfa Quận 1 giá cao, tận nơi</Link>
+                </p>
+                <p className="!mb-0 mt-1">
+                  👉 <Link href="/thu-mua-cua-nhom-xingfa-quan-2" className="text-[#bc700a] font-bold underline">Thu mua cửa nhôm Xingfa Quận 2 giá cao, tận nơi</Link>
+                </p>
+                <p className="!mb-0 mt-1">
+                  👉 <Link href="/thu-mua-cua-nhom-xingfa-quan-3" className="text-[#bc700a] font-bold underline">Thu mua cửa nhôm Xingfa Quận 3 giá cao, tận nơi</Link>
+                </p>
+                <p className="!mb-0 mt-1">
+                  👉 <Link href="/thu-mua-cua-nhom-xingfa-quan-5" className="text-[#bc700a] font-bold underline">Thu mua cửa nhôm Xingfa Quận 5 giá cao, tận nơi</Link>
+                </p>
+                <p className="!mb-0 mt-1">
+                  👉 <Link href="/thu-mua-cua-nhom-xingfa-quan-10" className="text-[#bc700a] font-bold underline">Thu mua cửa nhôm Xingfa Quận 10 giá cao, tận nơi</Link>
+                </p>
+                <p className="!mb-0 mt-1">
+                  👉 <Link href="/thu-mua-cua-nhom-xingfa-tai-binh-duong" className="text-[#bc700a] font-bold underline">Thu mua cửa nhôm Xingfa tại Bình Dương giá cao, tận nơi</Link>
+                </p>
+              </div>
+
               {/* Footer Thông Tin Liên Hệ */}
               <div className="mb-6 mt-8 border-t pt-4">
                 <h5 className="text-xl font-bold mb-4 uppercase text-[#000099]">THU MUA ĐỒ CŨ VIỆT ANH</h5>

@@ -133,6 +133,20 @@ export default function ThuMuaCuaGoPage() {
                 ))}
               </div>
 
+              {/* Bài viết liên quan */}
+              <div className="mt-10 p-5 rounded-lg border border-[#f5d6af] bg-[#fdf7ef]">
+                <p className="!mb-2 font-bold text-[#111111]">Bài viết liên quan:</p>
+                <p className="!mb-0">
+                  👉 <Link href="/thu-mua-cua-go-cu-tai-tphcm" className="text-[#bc700a] font-bold underline">Thu mua cửa gỗ cũ tại TPHCM giá cao, tận nơi</Link>
+                </p>
+                <p className="!mb-0 mt-1">
+                  👉 <Link href="/thu-mua-cua-go-cong-trinh-tai-tphcm" className="text-[#bc700a] font-bold underline">Thu mua cửa gỗ công trình tại TPHCM, số lượng lớn</Link>
+                </p>
+                <p className="!mb-0 mt-1">
+                  👉 <Link href="/thu-mua-cua-go-cu-gia-cao-tai-tphcm" className="text-[#bc700a] font-bold underline">Thu mua cửa gỗ cũ giá cao tại TPHCM – định giá đúng chất liệu</Link>
+                </p>
+              </div>
+
               {/* Footer Thông Tin Liên Hệ */}
               <div className="mt-12 mb-6 border-t pt-6 bg-blue-50 p-6 rounded-lg">
                 <h5 className="text-xl font-bold mb-4 uppercase text-[#2c3e50]">

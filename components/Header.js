@@ -88,14 +88,14 @@ export default function Header() {
 
             {/* Thu Mua Cửa Cũ */}
             <li className="relative group h-full cursor-pointer flex items-center">
-              <div className="flex items-center text-white group-hover:bg-white/20 group-hover:text-brand-50 transition-colors py-2.5 px-3 xl:px-4 rounded">
+              <Link href="/thu-mua-cua-cu" className="flex items-center text-white group-hover:bg-white/20 group-hover:text-brand-50 transition-colors py-2.5 px-3 xl:px-4 rounded">
                 Thu Mua Cửa Cũ
                 <svg className="w-4 h-4 ml-1 group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" />
                 </svg>
-              </div>
+              </Link>
               <div className="absolute left-0 top-full w-[280px] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
-                <ul className="bg-white border-t-4 border-brand-600 shadow-2xl rounded-b-lg overflow-hidden text-left">
+                <ul className="bg-white border-t-4 border-brand-600 shadow-2xl rounded-b-lg overflow-hidden text-left max-h-[60vh] overflow-y-auto">
                   <li className="px-5 py-3.5 hover:bg-brand-50 text-gray-700 border-b border-gray-50 text-[13px] font-semibold hover:text-brand-600 hover:pl-8 transition-all duration-300">
                     <Link href="/thu-mua-cua-cu-gia-cao">Thu Mua Cửa Cũ Giá Cao</Link>
                   </li>
@@ -120,14 +120,14 @@ export default function Header() {
 
             {/* Thu Mua Đồ Cũ */}
             <li className="relative group h-full cursor-pointer flex items-center">
-              <div className="flex items-center text-white group-hover:bg-white/20 group-hover:text-brand-50 transition-colors py-2.5 px-3 xl:px-4 rounded">
+              <Link href="/thu-mua-do-cu" className="flex items-center text-white group-hover:bg-white/20 group-hover:text-brand-50 transition-colors py-2.5 px-3 xl:px-4 rounded">
                 Thu Mua Đồ Cũ
                 <svg className="w-4 h-4 ml-1 group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" />
                 </svg>
-              </div>
+              </Link>
               <div className="absolute left-0 top-full w-[340px] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
-                <ul className="bg-white border-t-4 border-brand-600 shadow-2xl rounded-b-lg overflow-hidden text-left">
+                <ul className="bg-white border-t-4 border-brand-600 shadow-2xl rounded-b-lg overflow-hidden text-left max-h-[60vh] overflow-y-auto">
                   <li className="px-5 py-3.5 hover:bg-brand-50 text-gray-700 border-b border-gray-50 text-[13px] font-semibold hover:text-brand-600 hover:pl-8 transition-all duration-300">
                     <Link href="/thu-mua-thiet-bi-ve-sinh">Thu Mua Thiết Bị Vệ Sinh Cũ</Link>
                   </li>
@@ -192,7 +192,7 @@ export default function Header() {
                 <li className="text-white hover:text-brand-100" onClick={() => setIsOpen(false)}><Link href="/#gioi-thieu">Giới Thiệu</Link></li>
 
                 {/* Thu Mua Cửa Cũ */}
-                <li className="border-t border-brand-500 pt-3 text-brand-100 text-[12px] font-black underline">Thu Mua Cửa Cũ</li>
+                <li className="border-t border-brand-500 pt-3 text-brand-100 text-[12px] font-black underline" onClick={() => setIsOpen(false)}><Link href="/thu-mua-cua-cu">Thu Mua Cửa Cũ (Xem tất cả)</Link></li>
                 <li className="pl-4 text-[13px] font-semibold text-brand-100 hover:text-white" onClick={() => setIsOpen(false)}>
                   <Link href="/thu-mua-cua-cu-gia-cao">Thu Mua Cửa Cũ Giá Cao</Link>
                 </li>
@@ -203,7 +203,7 @@ export default function Header() {
                   <Link href="/thu-mua-cua-go">Thu Mua Cửa Gỗ Cũ</Link>
                 </li>
                 <li className="pl-4 text-[13px] font-semibold text-brand-100 hover:text-white" onClick={() => setIsOpen(false)}>
-                  <Link href="/thu-mua-cong-nhom-duc">Thu Mua Cổng Nhôm Đúc</Link>
+                  <Link href="/thu-mua-cong-nhom">Thu Mua Cổng Nhôm Đúc</Link>
                 </li>
                 <li className="pl-4 text-[13px] font-semibold text-brand-100 hover:text-white" onClick={() => setIsOpen(false)}>
                   <Link href="/thu-mua-cua-cuon">Thu Mua Cửa Cuốn Cũ</Link>
@@ -213,9 +213,9 @@ export default function Header() {
                 </li>
 
                 {/* Thu Mua Đồ Cũ */}
-                <li className="border-t border-brand-500 pt-3 text-brand-100 text-[12px] font-black underline">Thu Mua Đồ Cũ</li>
+                <li className="border-t border-brand-500 pt-3 text-brand-100 text-[12px] font-black underline" onClick={() => setIsOpen(false)}><Link href="/thu-mua-do-cu">Thu Mua Đồ Cũ (Xem tất cả)</Link></li>
                 <li className="pl-4 text-[13px] font-semibold text-brand-100 hover:text-white" onClick={() => setIsOpen(false)}>
-                  <Link href="/mua-thiet-bi-ve-sinh-cu">Thu Mua Thiết Bị Vệ Sinh Cũ</Link>
+                  <Link href="/thu-mua-thiet-bi-ve-sinh">Thu Mua Thiết Bị Vệ Sinh Cũ</Link>
                 </li>
                 <li className="pl-4 text-[13px] font-semibold text-brand-100 hover:text-white" onClick={() => setIsOpen(false)}>
                   <Link href="/thu-mua-ton-cu">Thu Mua Tôn Cũ</Link>
@@ -224,16 +224,16 @@ export default function Header() {
                   <Link href="/thu-mua-xac-nha-xuong">Thu Mua Xác Nhà Kho Xưởng</Link>
                 </li>
                 <li className="pl-4 text-[13px] font-semibold text-brand-100 hover:text-white" onClick={() => setIsOpen(false)}>
-                  <Link href="/thu-mua-do-go-cu-tai-nha-tphcm">Thu Mua Đồ Gỗ Cũ</Link>
+                  <Link href="/thu-mua-do-go">Thu Mua Đồ Gỗ Cũ</Link>
                 </li>
                 <li className="pl-4 text-[13px] font-semibold text-brand-100 hover:text-white" onClick={() => setIsOpen(false)}>
                   <Link href="/thu-mua-van-san-go">Thu Mua Ván Sàn Gỗ</Link>
                 </li>
                 <li className="pl-4 text-[13px] font-semibold text-brand-100 hover:text-white" onClick={() => setIsOpen(false)}>
-                  <Link href="/thu-mua-tu-bep-go">Thu Mua Tủ Bếp Cũ</Link>
+                  <Link href="/thu-mua-tu-bep">Thu Mua Tủ Bếp Cũ</Link>
                 </li>
                 <li className="pl-4 text-[13px] font-semibold text-brand-100 hover:text-white" onClick={() => setIsOpen(false)}>
-                  <Link href="/thu-mua-do-go-cu-moi">Thu Mua Bàn Ghế Gỗ Cũ</Link>
+                  <Link href="/thu-mua-ban-ghe-go">Thu Mua Bàn Ghế Gỗ Cũ</Link>
                 </li>
 
                 <li className="border-t border-brand-500 pt-3 text-white hover:text-brand-100" onClick={() => setIsOpen(false)}>
