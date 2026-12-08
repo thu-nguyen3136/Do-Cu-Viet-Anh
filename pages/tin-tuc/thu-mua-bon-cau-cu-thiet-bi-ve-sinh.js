@@ -81,7 +81,7 @@ export default function Article2() {
           {/* Mini CTA internal link */}
           <div className="bg-gray-50 p-4 rounded-lg border border-gray-100 mb-6">
             <p className="text-gray-700">
-              Xem thêm dịch vụ: <Link href="/dich-vu-thanh-ly-do-go" className="text-[#e08a0d] font-semibold hover:underline">Thanh lý đồ gỗ tại TP.HCM</Link>
+              Xem thêm dịch vụ: <Link href="/thu-mua-do-go" className="text-[#e08a0d] font-semibold hover:underline">Thanh lý đồ gỗ tại TP.HCM</Link>
             </p>
           </div>
 

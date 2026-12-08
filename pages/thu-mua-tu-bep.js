@@ -125,6 +125,14 @@ export default function ThuMuaTuBepGoPage() {
                 </div>
               </div>
 
+              {/* Bài viết liên quan */}
+              <div className="mt-10 p-5 rounded-lg border border-[#f5d6af] bg-[#fdf7ef]">
+                <p className="!mb-2 font-bold text-[#111111]">Bài viết liên quan:</p>
+                <p className="!mb-0">
+                  👉 <Link href="/thu-mua-tu-bep-go-cu-tai-tphcm" className="text-[#bc700a] font-bold underline">Thu mua tủ bếp gỗ cũ tại TPHCM giá tốt, tận nơi</Link>
+                </p>
+              </div>
+
               {/* Footer Thông Tin Liên Hệ */}
               <div className="mb-6 mt-8">
                 <h2 className="text-[20px] md:text-[24px] font-bold mb-4 uppercase"><em><strong>THU MUA ĐỒ CŨ VIỆT ANH</strong></em></h2>

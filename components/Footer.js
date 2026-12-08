@@ -122,7 +122,7 @@ export default function Footer() {
             </h3>
             <ul className="space-y-4 text-gray-300 text-[14px] font-medium">
               <li>
-                <Link href="/thu-mua-cong-nhom-duc" className="flex items-center gap-3 hover:text-[#e08a0d] hover:translate-x-2 transition-all group">
+                <Link href="/thu-mua-cong-nhom" className="flex items-center gap-3 hover:text-[#e08a0d] hover:translate-x-2 transition-all group">
                   <span className="w-1.5 h-1.5 rounded-full bg-gray-600 group-hover:bg-[#e08a0d] transition-colors"></span>
                   Thu Mua Cổng Nhôm Đúc
                 </Link>
@@ -134,13 +134,13 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/thu-mua-do-go-cu-moi" className="flex items-center gap-3 hover:text-[#e08a0d] hover:translate-x-2 transition-all group">
+                <Link href="/thu-mua-do-go" className="flex items-center gap-3 hover:text-[#e08a0d] hover:translate-x-2 transition-all group">
                   <span className="w-1.5 h-1.5 rounded-full bg-gray-600 group-hover:bg-[#e08a0d] transition-colors"></span>
                   Thu Mua Đồ Gỗ Xưa & Nay
                 </Link>
               </li>
               <li>
-                <Link href="/thanh-ly-noi-that-khach-san" className="flex items-center gap-3 hover:text-[#e08a0d] hover:translate-x-2 transition-all group">
+                <Link href="/thu-mua-do-cu" className="flex items-center gap-3 hover:text-[#e08a0d] hover:translate-x-2 transition-all group">
                   <span className="w-1.5 h-1.5 rounded-full bg-gray-600 group-hover:bg-[#e08a0d] transition-colors"></span>
                   Thanh Lý Nội Thất Khách Sạn
                 </Link>
@@ -152,13 +152,13 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/mua-bon-cau-cu" className="flex items-center gap-3 hover:text-[#e08a0d] hover:translate-x-2 transition-all group">
+                <Link href="/thu-mua-thiet-bi-ve-sinh" className="flex items-center gap-3 hover:text-[#e08a0d] hover:translate-x-2 transition-all group">
                   <span className="w-1.5 h-1.5 rounded-full bg-gray-600 group-hover:bg-[#e08a0d] transition-colors"></span>
                   Thu Mua Bồn Cầu Cũ
                 </Link>
               </li>
               <li>
-                <Link href="/thu-mua-cua-cu-thanh-ly" className="flex items-center gap-3 hover:text-[#e08a0d] hover:translate-x-2 transition-all group">
+                <Link href="/thu-mua-cua-cu" className="flex items-center gap-3 hover:text-[#e08a0d] hover:translate-x-2 transition-all group">
                   <span className="w-1.5 h-1.5 rounded-full bg-gray-600 group-hover:bg-[#e08a0d] transition-colors"></span>
                   Thu Mua Cửa Cũ
                 </Link>
